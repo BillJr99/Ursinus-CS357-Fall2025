@@ -62,7 +62,7 @@ info:
     - rtitle: "JSON‑Based Agents with LangChain (blog)"
       rlink: "https://blog.langchain.com/json-based-agents-with-ollama-and-langchain/"
     - rtitle: "Opal by Google"
-      rlink: "http://opal.google/?mode=app"
+      rlink: "https://opal.google/?mode=app"
 
 tags:
   - ai
@@ -85,7 +85,7 @@ In recent years, AI has evolved from single‑turn chat to *agentic systems* cap
 
 ## Part 1 - LangFlow Tutorial (Canvas‑First)
 
-You may also use alternative no-code canvas systems such as [Opal](http://opal.google/?mode=app).  This tutorial will set up a local installation of LangFlow that you can use offline.
+You may also use alternative no-code canvas systems such as [Opal](https://opal.google/?mode=app).  This tutorial will set up a local installation of LangFlow that you can use offline.
 
 ### 1.1  Installation & Project Setup
 - Install and run LangFlow (latest stable):

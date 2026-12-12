@@ -81,7 +81,7 @@ In this assignment, you will **design a governance policy for the use of AI syst
    - Consider the implications for students, educators, or society at large.  
 
 ### Additional Context
-Consider the [Ursinus Questions](https://www.ursinus.edu/quest/the-questions/).  Here are a few prompts to consider for each section (however, you are welcome to come up with your own instead!):
+Consider the [Ursinus Questions](https://web.archive.org/web/20240910183430/https://www.ursinus.edu/quest/the-questions/).  Here are a few prompts to consider for each section (however, you are welcome to come up with your own instead!):
 
 1. **Understanding Bias in AI (Ursinus Question: What should matter to me?):**
    - Analyze the biases depicted in both "Coded Bias" and "Are We Automating Racism." How do these biases manifest in AI systems, and why should they matter to individuals, communities, and society at large?

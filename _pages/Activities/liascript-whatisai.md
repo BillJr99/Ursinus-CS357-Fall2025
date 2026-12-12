@@ -208,7 +208,7 @@ The system learns features that separate them.
 
    {{3}}
 ![Shower Head](https://m.media-amazon.com/images/I/71ktosp5y0L._AC_SL1500_.jpg)  
-![Shower Illustration](https://th.bing.com/th/id/R.21299c5b6bacb3c08f842978dd6f345a?rik=0d731k6resdaQA&pid=ImgRaw&r=0)  
+Shower Illustration (link no longer available)  
 ![Cartoon Shower](https://tse4.mm.bing.net/th/id/OIP.F7-4YJu3lzZjAMqd3mEdYAAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3)
 
 ---
@@ -293,7 +293,7 @@ Try it at the [Interactive Flower Species Classifier](https://www.billmongan.com
 - We can generate a probability space of possible words to follow a given word.
 - What are some of the limitations you observe?
 
-[View this project on Replit](https://replit.com/@BillJr99/BigramWordGenerator#main.py)
+View this project on Replit (link no longer available)
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BillJr99/Ursinus-CS357/blob/gh-pages/files/notebooks/Bigram_Word_Generator.ipynb)
 
@@ -359,7 +359,7 @@ Try it at the [Interactive Flower Species Classifier](https://www.billmongan.com
 
 ## Attention
 
-[View this project on Replit](https://replit.com/@BillJr99/AttentionExample#main.py)
+View this project on Replit (link no longer available)
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BillJr99/Ursinus-CS357/blob/gh-pages/files/notebooks/Attention.ipynb)
 
@@ -369,7 +369,7 @@ Try it at the [Interactive Flower Species Classifier](https://www.billmongan.com
 
 - A baseline: text prediction from sequential token analysis using Bidirectional Encoder Representations from Transformers (BERT)
 
-[View this project on Replit](https://replit.com/@BillJr99/TextPredictionNLPExample#main.py)
+View this project on Replit (link no longer available)
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BillJr99/Ursinus-CS357/blob/gh-pages/files/notebooks/Sentence_Prediction_with_BERT.ipynb)
 
@@ -425,7 +425,7 @@ Sometimes AI fabricates facts.
 - Appears confident.  
 - Hard to detect automatically.  
 
-![How many r's in strawberry](https://th.bing.com/th/id/OIP.wMsX-ZNQZAyjzu3KRQQFYAHaDE?w=347&h=144&c=7&r=0&o=7&pid=1.7&rm=3)
+How many r's in strawberry (link no longer available)
 
 ---
 

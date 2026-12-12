@@ -65,7 +65,7 @@ Personas can:
 - **Top-p (nucleus) Sampling:** restricts to smallest set of tokens whose cumulative probability ≥ p.  
 
 **Visual:**
-!?[Sampling effect on outputs](https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/transformers/output_variability.png)
+Sampling effect on outputs (link no longer available)
 
 ---
 
