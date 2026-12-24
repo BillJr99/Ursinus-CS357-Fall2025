@@ -208,7 +208,7 @@ The system learns features that separate them.
 
    {{3}}
 ![Shower Head](https://m.media-amazon.com/images/I/71ktosp5y0L._AC_SL1500_.jpg)  
-Shower Illustration (link no longer available)  
+Shower Illustration  
 ![Cartoon Shower](https://tse4.mm.bing.net/th/id/OIP.F7-4YJu3lzZjAMqd3mEdYAAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3)
 
 ---
@@ -293,7 +293,7 @@ Try it at the [Interactive Flower Species Classifier](https://www.billmongan.com
 - We can generate a probability space of possible words to follow a given word.
 - What are some of the limitations you observe?
 
-View this project on Replit (link no longer available)
+View this project on Replit
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BillJr99/Ursinus-CS357/blob/gh-pages/files/notebooks/Bigram_Word_Generator.ipynb)
 
@@ -359,7 +359,7 @@ View this project on Replit (link no longer available)
 
 ## Attention
 
-View this project on Replit (link no longer available)
+View this project on Replit
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BillJr99/Ursinus-CS357/blob/gh-pages/files/notebooks/Attention.ipynb)
 
@@ -369,7 +369,7 @@ View this project on Replit (link no longer available)
 
 - A baseline: text prediction from sequential token analysis using Bidirectional Encoder Representations from Transformers (BERT)
 
-View this project on Replit (link no longer available)
+View this project on Replit
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BillJr99/Ursinus-CS357/blob/gh-pages/files/notebooks/Sentence_Prediction_with_BERT.ipynb)
 
@@ -425,7 +425,7 @@ Sometimes AI fabricates facts.
 - Appears confident.  
 - Hard to detect automatically.  
 
-How many r's in strawberry (link no longer available)
+How many r's in strawberry
 
 ---
 

@@ -57,7 +57,7 @@ Steps:
 4. Concatenate retrieved text into LLM context window.  
 5. Generate grounded answer.  
 
-RAG pipeline workflow diagram (link no longer available)
+RAG pipeline workflow diagram
 
 ---
 

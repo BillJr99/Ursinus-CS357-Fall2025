@@ -281,7 +281,7 @@ for real,_ in dataloader:
 ## Studio: Hands-On Generative Modeling
 
 1. **N-gram Text Generation**  
-   - Try the Bigram Word Generator (link no longer available).  
+   - Try the Bigram Word Generator.  
    - What kinds of outputs does it produce?   
 
 2. **Image Generation Demo**  
